@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Service Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AutoCare</h1>
+    <p>Vehicle Service Management System</p>
+</header>
+
+<div class="container">
+    <h2>Book Vehicle Service</h2>
+
+    <form id="serviceForm">
+        <input type="text" id="customer" placeholder="Customer Name" required>
+        <input type="text" id="vehicle" placeholder="Vehicle Name" required>
+        <input type="text" id="number" placeholder="Vehicle Number" required>
+
+        <select id="service" required>
+            <option value="">Select Service</option>
+            <option value="General Service">General Service</option>
+            <option value="Oil Change">Oil Change</option>
+            <option value="Engine Repair">Engine Repair</option>
+            <option value="Full Service">Full Service</option>
+        </select>
+
+        <button type="submit">Book Service</button>
+    </form>
+
+    <h2>Service Records</h2>
+
+    <input type="text" id="search" placeholder="Search vehicle..."
+        oninput="displayServices()">
+
+    <div id="serviceList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
